@@ -1,70 +1,67 @@
+<div align="center">
 
-<img width="1000" height="315" alt="1" src="https://github.com/user-attachments/assets/34e13385-ae2e-4a2c-96f1-4492979e0134" />
+# Caio Matheus de Sousa
 
-<br>
-<br>
+`backend` · `bancos de dados` · `GIS`
 
-<p align="justify">
-  Olá, meu nome é Caio Matheus de Sousa, sou natural de São José dos Campos - São Paulo, Brasil.<br>
-  Sou desenvolvedor de software, com foco em backend, ênfase em aplicações Web. Estou cursando a formação de grau superior banco de dados. <br>
-  Além disso, atualmente estou trabalhando em uma empresa de software nacional voltado para o ramo de geolocalização e mapeamento, onde desempenho o papel de analista de suporte técnico e manutenção N1, executando principalmente operações GIS, manutenção e gerenciamento de Bancos de dados e atuações em máquinas virtuais, além do atendimento direto e especializado a mais de 100 prefeituras.
-</p>
-
-
-<details>
-<summary>Mais sobre mim</summary>
-Sou um profissional apaixonado por desafios, com foco em encontrar soluções criativas e eficientes. Atuo sempre com dedicação e bom humor, contribuindo para a construção de ambientes de trabalho harmoniosos, organizados e produtivos.  
-
-No campo das **habilidades técnicas**, possuo experiência sólida em diversas linguagens e tecnologias. Destaco meu domínio avançado em **Java**, além de proficiência consistente em **Python**, **Vue.js** e **OracleDB**. Tenho ainda conhecimento intermediário em **Rust** e em ferramentas como **MongoDB** e **Docker**.<br>
-Em bancos de dados relacionais, apresento um nível de excelência em **PostgreSQL** e **MySQL**, se caracterizando como meus pontos fortes.  
-Além disso, tenho conhecimentos fortes em metodologias utilizadas, como **Clean Code**, **Clean Architeture** e **Agile**, tendo uma afinidade grande ao **Scrum**.
-
-No que se refere às **habilidades interpessoais**, possuo alta capacidade de **proatividade**  e me destaco pela **comunicação** e **colaboração efetiva**. Tenho boa **autonomia e visão de negócio**, o que me permite atuar de forma estratégica e independente. Além disso, possuo base sólida em **organização, planejamento e entrega** , o que assegura consistência na execução de atividades e cumprimento de prazos.  
-
-</details>
-
-
-## Resumo de Principais Tecnologias
-
-<div align="left">
-
-| **Backend** | **Frontend** | **Bancos de dados** | **Ferramentas** |
-| :---: | :---: | :---: | :---: |
-| ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Rust](https://img.shields.io/badge/Rust-%23000000.svg?style=for-the-badge&logo=rust&logoColor=white) ![SpringBoot](https://img.shields.io/badge/SpringBoot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white) | ![HTML5](https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![Vue.js](https://img.shields.io/badge/Vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![React.js](https://img.shields.io/badge/Reactjs-%2335495e.svg?style=for-the-badge&logo=react&logoColor=%234FC08D) | ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-13aa52?style=for-the-badge&logo=mongodb&logoColor=white) | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![ClickUp](https://img.shields.io/badge/ClickUp-7B68EE?style=for-the-badge&logo=clickup&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) |
+*São José dos Campos – Brasil*
 
 </div>
 
-# Projetos Acadêmicos
-
-> Para que seja demonstrado, com maior visibilidade o que foi realizado em meu período de passagem pela faculdade, estarei encaminhando abaixo resumos sobre os projetos realizados, além de uma versão ramificada e adaptada para exibição facilitada.
-
-| **Semestre** | **Descrição da aplicação** | **Diretório Ramificado**|
-|:---: | :---: | :---:|
-| <a href="https://github.com/Caio-sousaFatec/PortFolioTG/blob/main/AgileAssesment.md">Primeiro Semestre </a> | Aplicação interna, executável para a realização de avaliações em equipe | <a href = "https://github.com/Caio-sousaFatec/API1" target="blank">![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)</a>|
-| <a href="https://github.com/Caio-sousaFatec/PortFolioTG/blob/main/SCHES.md">Segundo Semestre </a>  | Aplicação executável para a realização de registros e contabilidade de horas extras | <a href="https://github.com/Caio-sousaFatec/API-BD2" target="blank">![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) </a>|
-| <a href="https://github.com/Caio-sousaFatec/DataFlow-3Sem2024"> Terceiro Semestre </a> | Aplicação web, específica para a realização de pipelines pré determinadas | <a href="https://github.com/Caio-sousaFatec/DataFlow-3Sem2024" target="blank"> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) </a> |
-| <a href="https://github.com/Caio-sousaFatec/PortFolioTG/blob/main/GeoTrack.md"> Quarto Semestre </a> | Aplicação web, específica para geolocalização e rastreamento de base de dados interna | <a href="https://github.com/Caio-sousaFatec/GeoTrack-4Sem2024Main" target="blank"> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) </a> |
-| <a href="https://github.com/Caio-sousaFatec/PortFolioTG/blob/main/Stratify.md"> Quinto Semestre </a> | Aplicação web, específica para visualização de dados em dashboards de integração à aplicação Taiga.io | <a href="https://github.com/Caio-sousaFatec/API_5SEM" target="blank">![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) </a> |
-| <a href="https://github.com/Caio-sousaFatec/PortFolioTG/blob/main/VisionData.md"> Sexto Semestre </a> | Aplicação web, específica para verificação de base de dados para chamados e insights gerados por ML | <a href="https://github.com/Caio-sousaFatec/VisionData-6Sem2025Main" target="blank"> ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)</a> |
-
-
-# Atividades extracurrículares
----
-Além dos projetos realizados em fatec, também tive o prazer de lidar com certas experiências acadêmicas que me auxiliaram a entender o funcionamento da instituição, auxiliando diretamente alunos e docentes, ou puseram em prática minhas habilidades técnicas.
-## Atuação na CIPA
-Por um período de seis meses, participei ativamente da CIPA da FATEC, como aluno eleito, participando de reuniões valiosas sobre possíveis melhorias para facilitação e aprimoramento de convívio dentro das instalações da FATEC, também preparando pequenos eventos para conscientização de procedimentos realizados.
-## Representante de classe
-Também fui Representante de classe, durante os períodos de primeiro e segundo semestre, auxiliando o contato de professores e alunos, mobilizando a parte docente para cumprimento de necessidades de alunos, com base em dialogo com classe.
-## Interfatecs
-Participei efetivamente de duas edições de campeonatos de lógica de programação, exercitando não apenas a lógica de programação, também controle de prazos, lidar com trabalhos sob pressão, raciocínio lógico e trabalho em equipe.
 <br>
 
+> Eu gosto da parte que ninguém vê: o dado que precisa estar certo, a query que precisa ser rápida, o sistema que não pode cair às 3 da manhã.
 
-## Contatos
+<br>
 
-<a href="https://allmylinks.com/csousa2303">Todos meus links estão aqui!</a>
+Sou desenvolvedor de software com a cabeça no **backend**. Hoje, numa empresa nacional de geolocalização e mapeamento, sou analista de suporte e manutenção N1 — o que na prática significa manter **GIS**, bancos de dados e máquinas virtuais de pé para mais de **100 prefeituras** que dependem disso para funcionar. É um trabalho que me ensinou que código não é só código: é gente do outro lado esperando que tudo dê certo.
 
-<img width="1000" height="315" alt="Caio M  Sousa" src="https://github.com/user-attachments/assets/9f582738-5851-4b43-b567-0be913781541" />
+Em paralelo, curso a graduação em banco de dados e trato cada problema como um quebra-cabeça que dá pra resolver com calma, lógica e um bom humor que ajuda a não surtar quando o servidor resolve discordar de mim. Java é onde me sinto em casa; Python, Vue e Rust são onde gosto de explorar; PostgreSQL e Oracle são onde passo a maior parte das madrugadas.
 
+Acredito em fazer bem feito desde a primeira vez — **Clean Code**, **Clean Architecture** e **Scrum** não são buzzwords pra mim, são o que me deixa dormir tranquilo depois do deploy.
 
+<br>
 
+<div align="center">
+
+### Quer ver no que isso se transforma na prática?
+
+Projetos, casos reais e o que ando construindo — está tudo aqui:
+
+<a href="https://portfolio.vpsguardian.com" target="_blank">
+  <img src="https://img.shields.io/badge/▸%20VER%20MEU%20PORTF%C3%93LIO-portfolio.vpsguardian.com-2563EB?style=for-the-badge&logoColor=white" alt="Acessar portfólio" height="46" />
+</a>
+
+</div>
+
+<br>
+
+---
+
+<br>
+
+<div align="center">
+
+E se quiser voltar ao começo da história — a faculdade, os projetos de cada semestre, as evidências e o caminho até aqui:
+
+<a href="https://github.com/CSous-a/CSous-a/tree/Portfolio-Academico" target="_blank">
+  <img src="https://img.shields.io/badge/Portf%C3%B3lio%20Acad%C3%AAmico-181717?style=for-the-badge&logo=github&logoColor=white" alt="Portfólio Acadêmico" height="38" />
+</a>
+
+</div>
+
+<br>
+
+<details align="center">
+<summary>🇺🇸 In English</summary>
+<br>
+
+I'm a software developer with my head in the **backend**. Today, at a Brazilian geolocation and mapping company, I work as an N1 support and maintenance analyst — which in practice means keeping **GIS**, databases and virtual machines alive for over **100 city halls** that depend on them. It taught me that code is never just code: there's always someone on the other side hoping it all works.
+
+Alongside that, I'm pursuing a degree in databases and treat every problem as a puzzle worth solving with patience, logic, and the kind of humor that keeps you sane when the server decides to disagree with you. Java is where I feel at home; Python, Vue and Rust are where I like to explore; PostgreSQL and Oracle are where most of my late nights happen.
+
+I believe in doing it right the first time — **Clean Code**, **Clean Architecture** and **Scrum** aren't buzzwords to me, they're what lets me sleep after a deploy.
+
+**→ See it in practice:** [portfolio.vpsguardian.com](https://portfolio.vpsguardian.com)
+
+</details>
